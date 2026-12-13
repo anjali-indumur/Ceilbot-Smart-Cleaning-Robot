@@ -7,10 +7,7 @@ A drone-based roof-surface cleaning concept documented in the supplied project r
 ## Project information
 - **Project title:** Ceilbot – Smart Cleaning Robot
 - **Department:** Electronics and Communication Engineering
-- **Institution:** BITM, Ballari
-- **Project guide:** Mrs. Nilam Chedda
-- **Project associates (as listed in report):** I N Anjali, Kruthik E K, M Pavan Sai, Praveen U
-
+- **Project associate:** I N Anjali
 ## Project concept
 The report describes a lightweight drone-based device intended to remove dust and debris from roof surfaces. An operator uses an IR remote for basic maneuvering. An IR proximity sensor detects when the drone approaches the roof surface and triggers the vacuum motor; the vacuum is switched off when the drone moves away.
 
@@ -55,12 +52,3 @@ See `diagrams/System_Block_Diagram.png`.
 
 ## Getting started
 Start with `docs/project_documentation/Project_Overview.md`, then consult the complete source report in `docs/source_files/`.
-
-## Contributors
-- I N Anjali
-- Kruthik E K
-- M Pavan Sai
-- Praveen U
-
-## License
-No license was specified in the supplied materials. No license file is added so that licensing terms are not invented. The project contributors should choose and approve a license before publishing.
