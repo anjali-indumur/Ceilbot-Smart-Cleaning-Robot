@@ -32,7 +32,9 @@ Arduino IDE, Embedded C / Arduino programming, ESP-IDF, PlatformIO, Proteus, Tin
 - `diagrams/` — conceptual system block diagram and figures extracted from the IEEE paper.
 - `hardware/project_photos/` — images extracted from the Word report.
 - `software/firmware/` — reserved for the team's actual firmware.
-- `presentation/` — reserved for the PowerPoint presentation, not yet supplied.
+- `presentation/` — reserved for the PowerPoint presentation, not yet supplied
+- 
+- **Repository maintainer:** I N Anjali
 
 ## System workflow
 1. Operator sends movement commands using the IR remote.
