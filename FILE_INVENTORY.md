@@ -1,0 +1,46 @@
+# File Inventory
+
+This package contains the following files:
+
+- `.gitignore`
+- `README.md`
+- `diagrams/README.md`
+- `diagrams/System_Block_Diagram.png`
+- `diagrams/ieee_page_03_image_01.jpeg`
+- `diagrams/ieee_page_04_image_01.jpeg`
+- `diagrams/ieee_page_04_image_02.jpeg`
+- `diagrams/ieee_page_04_image_03.jpeg`
+- `diagrams/ieee_page_04_image_04.png`
+- `docs/project_documentation/Hardware_Requirements.md`
+- `docs/project_documentation/Methodology.md`
+- `docs/project_documentation/Project_Overview.md`
+- `docs/project_documentation/Software_Requirements.md`
+- `docs/project_documentation/Testing_and_Limitations.md`
+- `docs/source_files/Ceilbot_Group_Report.docx`
+- `docs/source_files/Ceilbot_Project_IEEE_Format.pdf`
+- `hardware/README.md`
+- `hardware/project_photos/report_image_01.jpeg`
+- `hardware/project_photos/report_image_02.jpeg`
+- `hardware/project_photos/report_image_03.jpeg`
+- `hardware/project_photos/report_image_04.jpeg`
+- `hardware/project_photos/report_image_05.jpeg`
+- `hardware/project_photos/report_image_06.jpeg`
+- `hardware/project_photos/report_image_07.jpeg`
+- `hardware/project_photos/report_image_08.jpeg`
+- `hardware/project_photos/report_image_09.jpeg`
+- `hardware/project_photos/report_image_10.jpeg`
+- `hardware/project_photos/report_image_11.jpeg`
+- `hardware/project_photos/report_image_12.jpeg`
+- `hardware/project_photos/report_image_13.jpeg`
+- `hardware/project_photos/report_image_14.png`
+- `hardware/project_photos/report_image_15.png`
+- `hardware/project_photos/report_image_16.jpeg`
+- `hardware/project_photos/report_image_17.jpeg`
+- `hardware/project_photos/report_image_18.jpeg`
+- `hardware/project_photos/report_image_19.jpeg`
+- `hardware/project_photos/report_image_20.jpeg`
+- `hardware/project_photos/report_image_21.jpeg`
+- `hardware/project_photos/report_image_22.jpeg`
+- `presentation/README.md`
+- `software/README.md`
+- `software/firmware/README.md`
